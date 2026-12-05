@@ -8,20 +8,6 @@
 
 <div align="center">
 
-![macOS](https://img.shields.io/badge/macOS-Universal-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-10%2B-0078d4?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-x86__64%20%7C%20Arm64%20%7C%20RISC--V-fcc624?style=for-the-badge&logo=linux&logoColor=black)
-![License](https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-green?style=for-the-badge)
-
-<br />
-
-<a href="https://photo.theatom.lk/download">
-<img src="https://img.shields.io/badge/Download%20Free-Pick%20Your%20System-3b63fb?style=for-the-badge&logo=safari&logoColor=white" height="50" />
-</a>
-
-<br />
-<br />
-
 **[Download page: https://photo.theatom.lk/download](https://photo.theatom.lk/download)**
 
 </div>
@@ -35,10 +21,6 @@
 > No account, no subscription, no trial.
 
 <br />
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/zakisheriff/Atom-Photo/main/docs/images/atomphoto-demo.jpg" alt="Atom Photo editing The Great Wave off Kanagawa with type layers, a layer style and Curves" width="100%" />
-</div>
 
 ---
 
