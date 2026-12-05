@@ -24,17 +24,17 @@
 
 ---
 
-## ⬇️ Downloads
+## Downloads
 
 The easiest way to get Atom Photo is the **[download page](https://photo.theatom.lk/download)**, which picks the right file for your system. Every file is also attached to the **[latest release](https://github.com/zakisheriff/Atom-Photo-Releases/releases/latest)**.
 
-### 🍎 macOS
+### macOS
 
 | Build | File |
 | --- | --- |
 | Apple silicon and Intel | `atomphoto-<version>-macos-universal.dmg` |
 
-### 🪟 Windows (10 or later)
+### Windows (10 or later)
 
 | Build | Installer | Portable |
 | --- | --- | --- |
@@ -42,21 +42,21 @@ The easiest way to get Atom Photo is the **[download page](https://photo.theatom
 | Arm (Snapdragon) | `windows-arm64.msi` | `windows-arm64-portable.zip` |
 | 32-bit | `windows-x86.msi` | `windows-x86-portable.zip` |
 
-### 🐧 Linux
+### Linux
 
 | Format | x86_64 | Arm64 | RISC-V |
 | --- | :---: | :---: | :---: |
-| AppImage (any distro) | ✅ | ✅ | |
-| `.deb` (Debian, Ubuntu) | ✅ | ✅ | |
-| `.rpm` (Fedora, openSUSE) | ✅ | ✅ | |
-| Flatpak | ✅ | | |
-| Tarball (`.tar.gz`) | ✅ | ✅ | ✅ |
+| AppImage (any distro) | Yes | Yes | |
+| `.deb` (Debian, Ubuntu) | Yes | Yes | |
+| `.rpm` (Fedora, openSUSE) | Yes | Yes | |
+| Flatpak | Yes | | |
+| Tarball (`.tar.gz`) | Yes | Yes | Yes |
 
 File names follow `atomphoto-<version>-<platform>.<ext>`.
 
 ---
 
-## 🛠️ Installing
+## Installing
 
 <details>
 <summary><strong>macOS</strong></summary>
@@ -96,7 +96,7 @@ flatpak install --user ./atomphoto-*-linux-x86_64.flatpak
 
 ---
 
-## ✨ What You Get
+## What You Get
 
 - **Layers, masks and adjustment layers**: every edit stays live and non-destructive.
 - **Real PSD and PSB files**: layers, masks, layer styles, type and smart objects, opened and saved faithfully.
@@ -107,7 +107,7 @@ flatpak install --user ./atomphoto-*-linux-x86_64.flatpak
 
 ---
 
-## 🔐 Verifying Downloads
+## Verifying Downloads
 
 To check a file, compare its SHA-256 hash with the one shown next to it on the release page:
 
@@ -121,16 +121,16 @@ Get-FileHash .\atomphoto-*.msi -Algorithm SHA256   # Windows
 
 ---
 
-## 🧭 Links
+## Links
 
-- 🌐 **Website:** [photo.theatom.lk](https://photo.theatom.lk)
-- 💻 **Source code:** [zakisheriff/Atom-Photo](https://github.com/zakisheriff/Atom-Photo)
-- 📖 **User guide:** [docs/user](https://github.com/zakisheriff/Atom-Photo/tree/main/docs/user)
-- 🐞 **Report a bug:** [Issues](https://github.com/zakisheriff/Atom-Photo/issues)
+- **Website:** [photo.theatom.lk](https://photo.theatom.lk)
+- **Source code:** [zakisheriff/Atom-Photo](https://github.com/zakisheriff/Atom-Photo)
+- **User guide:** [docs/user](https://github.com/zakisheriff/Atom-Photo/tree/main/docs/user)
+- **Report a bug:** [Issues](https://github.com/zakisheriff/Atom-Photo/issues)
 
 ---
 
-## 📄 License
+## License
 
 Atom Photo is free and open source, licensed under **MIT** or **Apache-2.0**, at your option. See the [source repository](https://github.com/zakisheriff/Atom-Photo) for the full licence texts and attribution.
 
