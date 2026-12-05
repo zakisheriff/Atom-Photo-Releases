@@ -127,7 +127,7 @@ flatpak install --user ./atomphoto-*-linux-x86_64.flatpak
 
 ## 🔐 Verifying Downloads
 
-Each release lists a SHA-256 checksum for every file. Check yours before installing:
+To check a file, compare its SHA-256 hash with the one shown next to it on the release page:
 
 ```bash
 shasum -a 256 atomphoto-*      # macOS and Linux
@@ -145,7 +145,6 @@ Get-FileHash .\atomphoto-*.msi -Algorithm SHA256   # Windows
 - 💻 **Source code:** [zakisheriff/Atom-Photo](https://github.com/zakisheriff/Atom-Photo)
 - 📖 **User guide:** [docs/user](https://github.com/zakisheriff/Atom-Photo/tree/main/docs/user)
 - 🐞 **Report a bug:** [Issues](https://github.com/zakisheriff/Atom-Photo/issues)
-- 💬 **Questions:** [Discussions](https://github.com/zakisheriff/Atom-Photo/discussions)
 
 ---
 
